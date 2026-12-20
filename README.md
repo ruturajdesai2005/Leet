@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-16-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-17-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--20-green?style=for-the-badge)
 
@@ -20,14 +20,14 @@
 |:---:|:---:|
 | 🟢 Easy | **14** |
 | 🟡 Medium | **2** |
-| 🔴 Hard | **0** |
-| **Total** | **16** |
+| 🔴 Hard | **1** |
+| **Total** | **17** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **16** |
+| Java | **17** |
 
 ## 📂 Repository Structure
 
@@ -51,26 +51,3 @@
 *Last updated: 2026-12-20* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0042-trapping-rain-water](https://github.com/ruturajdesai2005/Leet/tree/main/0042-trapping-rain-water/) | Hard |
-## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0042-trapping-rain-water](https://github.com/ruturajdesai2005/Leet/tree/main/0042-trapping-rain-water/) | Hard |
-## Dynamic Programming
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0042-trapping-rain-water](https://github.com/ruturajdesai2005/Leet/tree/main/0042-trapping-rain-water/) | Hard |
-## Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0042-trapping-rain-water](https://github.com/ruturajdesai2005/Leet/tree/main/0042-trapping-rain-water/) | Hard |
-## Monotonic Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0042-trapping-rain-water](https://github.com/ruturajdesai2005/Leet/tree/main/0042-trapping-rain-water/) | Hard |
-<!---LeetCode Topics End-->
