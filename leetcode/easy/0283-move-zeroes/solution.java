@@ -1,5 +1,5 @@
-class solution{
-    public void moveZero(int[] nums){
+class Solution{
+    public void moveZeroes(int[] nums){
 
         int i =0 ;
 
@@ -8,7 +8,7 @@ class solution{
                 int temp = nums[j];
                 nums[j] = nums[i];
                 nums[i] = temp;
-                i++
+                i++;
             }
         }
     }
