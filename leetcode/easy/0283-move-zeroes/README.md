@@ -42,13 +42,13 @@ Output: [0]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42 MB  
-**Submitted:** 2026-12-20T17:05:54.324Z  
+**Runtime:** 3 ms (beats 35.45%)  
+**Memory:** 47.4 MB (beats 19.16%)  
+**Submitted:** 2026-12-20T17:08:37.248Z  
 
 ```java
-class solution{
-    public void moveZero(int[] nums){
+class Solution{
+    public void moveZeroes(int[] nums){
 
         int i =0 ;
 
@@ -57,7 +57,7 @@ class solution{
                 int temp = nums[j];
                 nums[j] = nums[i];
                 nums[i] = temp;
-                i++
+                i++;
             }
         }
     }
