@@ -8,7 +8,7 @@ class Solution {
         int left = 0;
         int sum = 0;
 
-        for(int right = 0 ; i < nums.length ; right++ ){
+        for(int right = 0 ; right < nums.length ; right++ ){
             
             while(set.contains(nums[right])){
                 set.remove(nums[left]);
