@@ -4,9 +4,9 @@ class Solution {
         HashSet<Integer> set = new HashSet<>();
 
         int n = nums.length;
-        int maxSum = 0;        
+        long maxSum = 0;        
         int left = 0;
-        int sum = 0;
+        long sum = 0;
 
         for(int right = 0 ; right < nums.length ; right++ ){
             
