@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-19-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-20-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-2_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--21-green?style=for-the-badge)
 
@@ -19,15 +19,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **14** |
-| 🟡 Medium | **4** |
+| 🟡 Medium | **5** |
 | 🔴 Hard | **1** |
-| **Total** | **19** |
+| **Total** | **20** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **19** |
+| Java | **20** |
 
 ## 📂 Repository Structure
 
@@ -51,18 +51,3 @@
 *Last updated: 2026-12-21* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ruturajdesai2005/Leet/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
-## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ruturajdesai2005/Leet/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
-## Sliding Window
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ruturajdesai2005/Leet/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
-<!---LeetCode Topics End-->
