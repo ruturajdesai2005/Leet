@@ -57,9 +57,9 @@ We return 0 because no subarrays meet the conditions.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42 MB  
-**Submitted:** 2026-12-21T17:45:23.495Z  
+**Runtime:** 34 ms (beats 85.65%)  
+**Memory:** 98.3 MB (beats 50.08%)  
+**Submitted:** 2026-12-21T17:46:18.756Z  
 
 ```java
 class Solution {
@@ -68,9 +68,9 @@ class Solution {
         HashSet<Integer> set = new HashSet<>();
 
         int n = nums.length;
-        int maxSum = 0;        
+        long maxSum = 0;        
         int left = 0;
-        int sum = 0;
+        long sum = 0;
 
         for(int right = 0 ; right < nums.length ; right++ ){
             
