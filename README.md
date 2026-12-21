@@ -51,3 +51,18 @@
 *Last updated: 2026-12-21* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ruturajdesai2005/Leet/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ruturajdesai2005/Leet/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ruturajdesai2005/Leet/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
+<!---LeetCode Topics End-->
