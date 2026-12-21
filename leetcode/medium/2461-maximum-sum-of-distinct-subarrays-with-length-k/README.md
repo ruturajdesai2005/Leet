@@ -58,8 +58,8 @@ We return 0 because no subarrays meet the conditions.
 
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 41.5 MB  
-**Submitted:** 2026-12-21T17:44:05.974Z  
+**Memory:** 42 MB  
+**Submitted:** 2026-12-21T17:45:23.495Z  
 
 ```java
 class Solution {
@@ -72,7 +72,7 @@ class Solution {
         int left = 0;
         int sum = 0;
 
-        for(int right = 0 ; i < nums.length ; right++ ){
+        for(int right = 0 ; right < nums.length ; right++ ){
             
             while(set.contains(nums[right])){
                 set.remove(nums[left]);
